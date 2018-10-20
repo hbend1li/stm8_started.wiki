@@ -152,11 +152,15 @@ it was the only program that's able to communicate through the SWIM interface of
 Install **stm8flash** from [^AUR]  package
 
 ```shell
-# Arch linux 
+## Arch linux 
 $ yaourt -S aur/stm8flash-git
 
-# Ubuntu linux
-# Compile from git repo
+## Ubuntu linux
+## Install from src git repo
+$ git clone https://github.com/vdudouyt/stm8flash.git
+$ cd stm8flash
+$ make
+$ sudo make install
 ```
 
 > GitHub opensource software distributed on [vdudouyt/stm8flash](https://github.com/vdudouyt/stm8flash)
